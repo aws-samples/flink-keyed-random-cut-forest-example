@@ -37,7 +37,7 @@ under the License.
 		<aws.connector.version>5.0.0-1.20</aws.connector.version>
 		<randomcutforest.version>4.1.0</randomcutforest.version>
 		<lombok.verion>1.18.34</lombok.verion>
-		<log4j.version>2.23.1</log4j.version>
+		<log4j.version>2.25.3</log4j.version>
 	</properties>
 
 	<dependencies>
