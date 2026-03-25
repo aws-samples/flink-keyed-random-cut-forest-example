@@ -183,10 +183,10 @@ public class KeyRandomCutForestOperator<IN, OUT> extends KeyedProcessFunction<St
         return RandomCutForest.builder()
                 .dimensions(modelParams.getDimensions() * modelParams.getShingleSize())
                 .shingleSize(modelParams.getShingleSize())
+                .internalShinglingEnabled(true)
                 .numberOfTrees(modelParams.getNumberOfTrees())
                 .sampleSize(modelParams.getSampleSize())
                 .outputAfter(modelParams.getOutputAfter())
-                // TODO use any additional supported parameter
                 .build();
     }
 
